@@ -26,5 +26,6 @@ Here is the page for suggestions - for example, replacing Tux with Mario. You ca
 * Shell Mario - Bowling Ball Tux: 
 * Boom Boom - ReTux Snowman: 
 * Yoshi - Sasha the plush Husky: 
+* Sumo Bro - Spiny Leopard Seal: 
 
 * And more that you can edit onto this page if you want!
