@@ -13,10 +13,11 @@ Here is the page for suggestions - for example, replacing Tux with Mario. You ca
 
 # Unimplmented//P-Star7 is Unsure/Contentious
 * Bowser - Nolok (SuperTux Design): / Nolok (Less Bowser-like Design): P-Star 7 /SuperTux Yeti, or in other words, ReTux Snow King: 
-* Toad - Fun Pif the Puffin: /Penny: 
+* Toad - SuperTux Fun Pif the Puffin: /SuperTux Penny: /SuperTux Walrus: 
 * Koopa Troopa - SuperTux Mr. Ice Block: / Snail with bowling-ball shell: 
 * Galoomba - SMC Furball: 
 * Rex - SMC Krush: 
+* Banzai Bill - SMC Rokko: 
 * ? Block - Christmas Present: /SuperTux ? Stone: 
 * Red Ninji - Bouncing Mushroom
 * Fire Tux - SuperTux M2 Design: /SuperTux M1 Design: 
